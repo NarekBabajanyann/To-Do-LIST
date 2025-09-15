@@ -1,0 +1,43 @@
+.AddForm {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.AddForm>input {
+    width: 75%;
+    height: 5vh;
+    padding: 0 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.AddForm>input:focus {
+    border: solid 2px #323232;
+}
+
+.AddForm>button {
+    width: 22%;
+    height: 5vh;
+    border-radius: 5px 5px 0;
+    border: solid #323232;
+    background-color: #323232;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.4s;
+    user-select: none;
+}
+
+.AddForm>button:hover {
+    border-radius: 5px;
+    transform: scale(1.04);
+}
+
+.AddForm>button:active {
+    transform: scale(0.95);
+}

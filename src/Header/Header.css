@@ -1,0 +1,13 @@
+header {
+    width: 40%;
+    background-color: #323232;
+    margin-bottom: 5vh;
+    color: #f1f2f3;
+    border-radius: 20px;
+    text-align: center;
+    padding: 2vh 0;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    user-select: none;
+}

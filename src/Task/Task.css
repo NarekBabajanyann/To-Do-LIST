@@ -1,0 +1,26 @@
+.task {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vh 1vw;
+    border: solid 2px;
+    border-radius: 5px;
+}
+
+.task>.text {
+    width: 85%;
+}
+
+.task>.delete {
+    font-size: 20px;
+    color: #d30e0e;
+    cursor: pointer;
+    user-select: none;
+    opacity: 0;
+    transition: opacity ease 0.3s;
+}
+
+.task:hover .delete {
+    opacity: 1;
+}
